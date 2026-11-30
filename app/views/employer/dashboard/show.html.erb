@@ -1,3 +1,6 @@
 <h1>Личный кабинет работодателя</h1>
-<p>Добро пожаловать, <%= Current.employer.email %></p>
+<p>Добро пожаловать, <%= Current.employer.name %></p>
+<%= link_to "Мои вакансии", employer_vacancies_path %>
+<%= link_to "Изменить название", edit_employer_profile_path %>
+
 <%= button_to "Выйти", auth_employer_session_path, method: :delete %>

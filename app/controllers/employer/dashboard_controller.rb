@@ -1,6 +1,4 @@
-class Employer::DashboardController < ApplicationController
-  before_action :authenticate_employer!
-
+class Employer::DashboardController < Employer::BaseController
   def show
   end
 end

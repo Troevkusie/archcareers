@@ -1,0 +1,15 @@
+<h1>Представьтесь</h1>
+<p>Как называется ваша компания или бюро? Это название увидят кандидаты.</p>
+
+<%= form_with model: @employer, url: employer_profile_path, method: :patch do |f| %>
+  <% if @employer.errors.any? %>
+    <div><%= @employer.errors.full_messages.join(", ") %></div>
+  <% end %>
+
+  <div>
+    <%= f.label :name, "Название компании" %>
+    <%= f.text_field :name %>
+  </div>
+
+  <%= f.submit "Сохранить" %>
+<% end %>
