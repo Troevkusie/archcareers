@@ -22,5 +22,7 @@ Rails.application.routes.draw do
 
   namespace :employer do
     get "dashboard", to: "dashboard#show"
+    resource :profile, only: [ :edit, :update ]
+    resources :vacancies, only: [ :index, :show, :new, :create, :edit, :update ]
   end
 end

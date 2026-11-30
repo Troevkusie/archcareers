@@ -31,7 +31,7 @@ class Employers::RegistrationsControllerTest < ActionDispatch::IntegrationTest
   end
 
   test "employer cannot register with an email that is already taken" do
-    existing_email = employers(:one).email
+    existing_email = employers(:acme).email
 
     assert_no_difference "Employer.count" do
       post auth_employer_registration_path, params: {

@@ -1,9 +1,15 @@
 # Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
 
-one:
-  email: one@example.com
-  password_digest: <%= BCrypt::Password.create("password123")%>
+acme:
+  email: hr@acme.test
+  password_digest: <%= BCrypt::Password.create("password123") %>
+  name: Бюро Акме
 
-two:
-  email: two@example.com
-  password_digest: <%= BCrypt::Password.create("password123")%>
+other:
+  email: hr@other.test
+  password_digest: <%= BCrypt::Password.create("password123") %>
+  name: Чужое бюро
+
+nameless:
+  email: new@acme.test
+  password_digest: <%= BCrypt::Password.create("password123") %>
