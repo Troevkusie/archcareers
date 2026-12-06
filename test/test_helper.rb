@@ -13,3 +13,13 @@ module ActiveSupport
     # Add more helper methods to be used by all tests here...
   end
 end
+
+class ActionDispatch::IntegrationTest
+  def sign_in_as_employer(employer, password: "password123")
+    post auth_employer_session_path, params: { email: employer.email, password: password }
+  end
+
+  def sign_in_as_candidate(candidate, password: "password123")
+    post auth_candidate_session_path, params: { email: candidate.email, password: password }
+  end
+end

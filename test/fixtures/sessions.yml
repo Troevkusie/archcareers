@@ -2,14 +2,12 @@
 
 one:
   candidate: one
-  employer: one
   token: token_one
   user_agent: MyString
   ip_address: MyString
 
 two:
-  candidate: two
-  employer: two
+  employer: acme
   token: token_two
   user_agent: MyString
   ip_address: MyString
